@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BADU MALLA | Sri Lankan Marketplace</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f7f7f7;color:#222}
+header{background:#fff;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;box-shadow:0 2px 8px #ddd}
+.logo{font-size:27px;font-weight:900;color:#ed741d}
+.logo span{color:#222}
+nav a{color:#333;text-decoration:none;margin:0 10px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#ed741d,#ffae39);padding:55px 7%;color:white}
+.hero h1{font-size:42px;margin-bottom:12px}
+.hero p{font-size:18px;margin-bottom:22px}
+.search{display:flex;max-width:550px;background:white;border-radius:8px;overflow:hidden}
+.search input{flex:1;min-width:0;padding:15px;border:0;outline:0;font-size:15px}
+.search button{border:0;background:#222;color:white;padding:0 22px;cursor:pointer}
+.container{padding:35px 6%}
+.heading{font-size:25px;margin-bottom:20px}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:15px}
+.category{background:white;padding:22px 10px;text-align:center;border-radius:12px;box-shadow:0 2px 8px #ddd;cursor:pointer}
+.category .emoji{font-size:32px;margin-bottom:9px}
+.category:hover,.product:hover{transform:translateY(-3px)}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+.product{background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px #ddd;transition:.2s}
+.product img{width:100%;height:175px;object-fit:cover;background:#eee}
+.product-info{padding:15px}
+.product h3{font-size:17px;margin-bottom:9px}
+.price{color:#ed741d;font-size:20px;font-weight:bold;margin-bottom:12px}
+.contact{display:block;text-align:center;background:#159447;color:white;padding:11px;text-decoration:none;border-radius:7px;font-weight:bold}
+footer{background:#222;color:white;text-align:center;padding:28px;margin-top:35px}
+footer p{margin-top:8px;color:#ccc}
+@media(max-width:600px){
+.hero h1{font-size:30px}
+nav{width:100%;display:flex;justify-content:space-between}
+nav a{margin:0;font-size:13px}
+.container{padding:25px 4%}
+.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.product img{height:130px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🛍️ BADU <span>MALLA</span></div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Welcome to BADU MALLA 🇱🇰</h1>
+  <p>Everything you need, all in one place!</p>
+  <div class="search">
+    <input id="searchInput" type="text" placeholder="Search products...">
+    <button onclick="searchProducts()">Search</button>
+  </div>
+</section>
+
+<section class="container" id="categories">
+  <h2 class="heading">Shop by Categories</h2>
+  <div class="categories">
+    <div class="category" onclick="filterCategory('Electronics')"><div class="emoji">📱</div>Electronics</div>
+    <div class="category" onclick="filterCategory('Fashion')"><div class="emoji">👕</div>Fashion</div>
+    <div class="category" onclick="filterCategory('Home')"><div class="emoji">🏠</div>Home</div>
+    <div class="category" onclick="filterCategory('Vehicles')"><div class="emoji">🏍️</div>Vehicles</div>
+    <div class="category" onclick="filterCategory('Other')"><div class="emoji">🎁</div>Other</div>
+  </div>
+</section>
+
+<section class="container" id="products">
+  <h2 class="heading" id="productHeading">Latest Products</h2>
+  <div class="products" id="productList">
+
+    <div class="product" data-category="Electronics">
+      <img src="https://placehold.co/400x300?text=Mobile+Phone" alt="Mobile Phone">
+      <div class="product-info">
+        <h3>Mobile Phone</h3>
+        <div class="price">Rs. 25,000</div>
+        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
+      </div>
+    </div>
+
+    <div class="product" data-category="Fashion">
+      <img src="https://placehold.co/400x300?text=Fashion" alt="Fashion">
+      <div class="product-info">
+        <h3>Fashion Collection</h3>
+        <div class="price">Rs. 3,500</div>
+        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
+      </div>
+    </div>
+
+    <div class="product" data-category="Home">
+      <img src="https://placehold.co/400x300?text=Home+Items" alt="Home Items">
+      <div class="product-info">
+        <h3>Home Items</h3>
+        <div class="price">Rs. 5,000</div>
+        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
+      </div>
+    </div>
+
+    <div class="product" data-category="Vehicles">
+      <img src="https://placehold.co/400x300?text=Bike" alt="Bike">
+      <div class="product-info">
+        <h3>Motorbike Accessories</h3>
+        <div class="price">Rs. 2,000</div>
+        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <h2>🛍️ BADU MALLA</h2>
+  <p>Sri Lankan Online Marketplace 🇱🇰</p>
+  <p>Buy • Sell • Connect</p>
+  <p>© 2026 BADU MALLA. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchProducts(){
+  const query=document.getElementById('searchInput').value.toLowerCase();
+  document.querySelectorAll('.product').forEach(product=>{
+    product.style.display=product.innerText.toLowerCase().includes(query)?'':'none';
+  });
+  document.getElementById('productHeading').innerText='Search Results';
+}
+function filterCategory(category){
+  document.querySelectorAll('.product').forEach(product=>{
+    product.style.display=product.dataset.category===category?'':'none';
+  });
+  document.getElementById('productHeading').innerText=category+' Products';
+  document.getElementById('products').scrollIntoView({behavior:'smooth'});
+}
+function demoMessage(event){
+  event.preventDefault();
+  alert('This is a demo product. Seller contact will be connected later.');
+}
+</script>
+
+</body>
+</html>
