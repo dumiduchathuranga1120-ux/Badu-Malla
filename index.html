@@ -3,146 +3,177 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BADU MALLA | Sri Lankan Marketplace</title>
+<title>BADU MALLA LK | Online Shopping Sri Lanka</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,sans-serif;background:#f7f7f7;color:#222}
-header{background:#fff;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;box-shadow:0 2px 8px #ddd}
-.logo{font-size:27px;font-weight:900;color:#ed741d}
+a{text-decoration:none;color:inherit}
+.topbar{background:#222;color:white;text-align:center;padding:9px;font-size:13px}
+header{background:white;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{font-size:27px;font-weight:900;color:#f36b16}
 .logo span{color:#222}
-nav a{color:#333;text-decoration:none;margin:0 10px;font-weight:bold}
-.hero{background:linear-gradient(120deg,#ed741d,#ffae39);padding:55px 7%;color:white}
-.hero h1{font-size:42px;margin-bottom:12px}
-.hero p{font-size:18px;margin-bottom:22px}
-.search{display:flex;max-width:550px;background:white;border-radius:8px;overflow:hidden}
-.search input{flex:1;min-width:0;padding:15px;border:0;outline:0;font-size:15px}
-.search button{border:0;background:#222;color:white;padding:0 22px;cursor:pointer}
-.container{padding:35px 6%}
-.heading{font-size:25px;margin-bottom:20px}
-.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:15px}
-.category{background:white;padding:22px 10px;text-align:center;border-radius:12px;box-shadow:0 2px 8px #ddd;cursor:pointer}
-.category .emoji{font-size:32px;margin-bottom:9px}
-.category:hover,.product:hover{transform:translateY(-3px)}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
-.product{background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px #ddd;transition:.2s}
-.product img{width:100%;height:175px;object-fit:cover;background:#eee}
+.search{display:flex;flex:1;max-width:500px;background:#f2f2f2;border-radius:30px;overflow:hidden}
+.search input{flex:1;border:0;background:transparent;padding:14px;outline:none;font-size:14px;min-width:0}
+.search button{border:0;background:#f36b16;color:white;padding:0 23px;cursor:pointer;font-weight:bold}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:bold}
+nav a:hover{color:#f36b16}
+.hero{margin:22px auto;background:linear-gradient(110deg,#f36b16,#ff9a43);color:white;padding:65px 7%;border-radius:18px;max-width:1200px;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}
+.hero h1{font-size:42px;line-height:1.15;margin-bottom:15px}
+.hero p{font-size:17px;margin-bottom:24px}
+.hero a{display:inline-block;background:white;color:#e95e0b;padding:13px 25px;border-radius:30px;font-weight:bold}
+.hero-icon{font-size:110px}
+.section{max-width:1200px;margin:38px auto;padding:0 18px}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.section-title h2{font-size:25px}
+.section-title span{color:#f36b16;font-size:14px}
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.category{background:white;padding:23px 10px;text-align:center;border-radius:14px;cursor:pointer;box-shadow:0 3px 15px #00000008;transition:.2s}
+.category:hover{transform:translateY(-5px);box-shadow:0 7px 20px #00000012}
+.category .emoji{font-size:35px;margin-bottom:10px}
+.category h3{font-size:14px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product{background:white;border-radius:14px;overflow:hidden;box-shadow:0 3px 15px #00000009;transition:.2s}
+.product:hover{transform:translateY(-4px)}
+.product img{width:100%;height:190px;object-fit:cover;background:#eee}
 .product-info{padding:15px}
-.product h3{font-size:17px;margin-bottom:9px}
-.price{color:#ed741d;font-size:20px;font-weight:bold;margin-bottom:12px}
-.contact{display:block;text-align:center;background:#159447;color:white;padding:11px;text-decoration:none;border-radius:7px;font-weight:bold}
-footer{background:#222;color:white;text-align:center;padding:28px;margin-top:35px}
-footer p{margin-top:8px;color:#ccc}
-@media(max-width:600px){
-.hero h1{font-size:30px}
-nav{width:100%;display:flex;justify-content:space-between}
-nav a{margin:0;font-size:13px}
-.container{padding:25px 4%}
-.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.product img{height:130px}
+.product-info small{color:#888}
+.product-info h3{font-size:16px;margin:8px 0}
+.price{color:#f36b16;font-size:19px;font-weight:bold;margin:10px 0}
+.product button{width:100%;padding:11px;border:0;background:#f36b16;color:white;border-radius:7px;font-weight:bold;cursor:pointer}
+.product button:hover{background:#df590b}
+.empty{text-align:center;padding:35px;grid-column:1/-1;color:#777}
+footer{background:#222;color:white;padding:40px 7%;margin-top:50px}
+.footer-content{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+footer h2{color:#ff8a35;margin-bottom:12px}
+footer p{color:#ccc;line-height:1.8;font-size:14px}
+footer .copyright{border-top:1px solid #444;margin-top:25px;padding-top:18px;text-align:center;color:#aaa;font-size:13px}
+@media(max-width:800px){
+header{padding:15px 4%}
+nav{width:100%;justify-content:center}
+.hero{margin:15px;padding:40px 7%}
+.hero h1{font-size:31px}
+.hero-icon{font-size:70px}
+.products{grid-template-columns:repeat(2,1fr);gap:12px}
+.product img{height:145px}
+.categories{grid-template-columns:repeat(3,1fr);gap:10px}
+}
+@media(max-width:420px){
+.logo{font-size:23px}
+.hero h1{font-size:27px}
+.hero-icon{font-size:48px}
+.categories{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
 <body>
 
+<div class="topbar">🇱🇰 Sri Lanka's Online Marketplace | Shop Smart, Shop Easy!</div>
+
 <header>
-  <div class="logo">🛍️ BADU <span>MALLA</span></div>
-  <nav>
-    <a href="#">Home</a>
-    <a href="#categories">Categories</a>
-    <a href="#products">Products</a>
-  </nav>
+<a class="logo" href="#">🛍️ BADU <span>MALLA</span></a>
+<div class="search">
+<input type="text" id="searchInput" placeholder="Search for products...">
+<button onclick="searchProducts()">Search</button>
+</div>
+<nav>
+<a href="#">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+</nav>
 </header>
 
 <section class="hero">
-  <h1>Welcome to BADU MALLA 🇱🇰</h1>
-  <p>Everything you need, all in one place!</p>
-  <div class="search">
-    <input id="searchInput" type="text" placeholder="Search products...">
-    <button onclick="searchProducts()">Search</button>
-  </div>
+<div>
+<h1>Welcome to<br>BADU MALLA LK!</h1>
+<p>Everything you need, all in one place.</p>
+<a href="#products">Explore Products →</a>
+</div>
+<div class="hero-icon">🛒</div>
 </section>
 
-<section class="container" id="categories">
-  <h2 class="heading">Shop by Categories</h2>
-  <div class="categories">
-    <div class="category" onclick="filterCategory('Electronics')"><div class="emoji">📱</div>Electronics</div>
-    <div class="category" onclick="filterCategory('Fashion')"><div class="emoji">👕</div>Fashion</div>
-    <div class="category" onclick="filterCategory('Home')"><div class="emoji">🏠</div>Home</div>
-    <div class="category" onclick="filterCategory('Vehicles')"><div class="emoji">🏍️</div>Vehicles</div>
-    <div class="category" onclick="filterCategory('Other')"><div class="emoji">🎁</div>Other</div>
-  </div>
+<section class="section" id="categories">
+<div class="section-title">
+<h2>Shop by Categories</h2>
+<span>Find what you need</span>
+</div>
+<div class="categories">
+<div class="category" onclick="filterCategory('Electronics')"><div class="emoji">📱</div><h3>Electronics</h3></div>
+<div class="category" onclick="filterCategory('Fashion')"><div class="emoji">👕</div><h3>Fashion</h3></div>
+<div class="category" onclick="filterCategory('Home')"><div class="emoji">🏠</div><h3>Home & Living</h3></div>
+<div class="category" onclick="filterCategory('Vehicles')"><div class="emoji">🏍️</div><h3>Vehicles</h3></div>
+<div class="category" onclick="filterCategory('Other')"><div class="emoji">🎁</div><h3>Other</h3></div>
+</div>
 </section>
 
-<section class="container" id="products">
-  <h2 class="heading" id="productHeading">Latest Products</h2>
-  <div class="products" id="productList">
+<section class="section" id="products">
+<div class="section-title">
+<h2>Latest Products</h2>
+<span onclick="showAll()" style="cursor:pointer">View All →</span>
+</div>
+<div class="products" id="productList">
 
-    <div class="product" data-category="Electronics">
-      <img src="https://placehold.co/400x300?text=Mobile+Phone" alt="Mobile Phone">
-      <div class="product-info">
-        <h3>Mobile Phone</h3>
-        <div class="price">Rs. 25,000</div>
-        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
-      </div>
-    </div>
+<div class="product" data-category="Electronics" data-name="Smartphone">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="Smartphone">
+<div class="product-info"><small>Electronics</small><h3>Smartphone</h3><div class="price">Rs. 45,000</div><button onclick="contactSeller()">Contact Seller</button></div>
+</div>
 
-    <div class="product" data-category="Fashion">
-      <img src="https://placehold.co/400x300?text=Fashion" alt="Fashion">
-      <div class="product-info">
-        <h3>Fashion Collection</h3>
-        <div class="price">Rs. 3,500</div>
-        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
-      </div>
-    </div>
+<div class="product" data-category="Fashion" data-name="Fashion Clothing">
+<img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=500" alt="Fashion">
+<div class="product-info"><small>Fashion</small><h3>Fashion Clothing</h3><div class="price">Rs. 3,500</div><button onclick="contactSeller()">Contact Seller</button></div>
+</div>
 
-    <div class="product" data-category="Home">
-      <img src="https://placehold.co/400x300?text=Home+Items" alt="Home Items">
-      <div class="product-info">
-        <h3>Home Items</h3>
-        <div class="price">Rs. 5,000</div>
-        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
-      </div>
-    </div>
+<div class="product" data-category="Home" data-name="Home Furniture">
+<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500" alt="Furniture">
+<div class="product-info"><small>Home & Living</small><h3>Home Furniture</h3><div class="price">Rs. 25,000</div><button onclick="contactSeller()">Contact Seller</button></div>
+</div>
 
-    <div class="product" data-category="Vehicles">
-      <img src="https://placehold.co/400x300?text=Bike" alt="Bike">
-      <div class="product-info">
-        <h3>Motorbike Accessories</h3>
-        <div class="price">Rs. 2,000</div>
-        <a class="contact" href="#" onclick="demoMessage(event)">Contact Seller</a>
-      </div>
-    </div>
+<div class="product" data-category="Vehicles" data-name="Motorcycle">
+<img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=500" alt="Motorcycle">
+<div class="product-info"><small>Vehicles</small><h3>Motorcycle</h3><div class="price">Rs. 180,000</div><button onclick="contactSeller()">Contact Seller</button></div>
+</div>
 
-  </div>
+</div>
 </section>
 
 <footer>
-  <h2>🛍️ BADU MALLA</h2>
-  <p>Sri Lankan Online Marketplace 🇱🇰</p>
-  <p>Buy • Sell • Connect</p>
-  <p>© 2026 BADU MALLA. All Rights Reserved.</p>
+<div class="footer-content">
+<div><h2>🛍️ BADU MALLA</h2><p>Sri Lanka's Online Marketplace.<br>Buy and sell with ease!</p></div>
+<div><h3>Quick Links</h3><p><a href="#">Home</a><br><a href="#categories">Categories</a><br><a href="#products">Products</a></p></div>
+<div><h3>Contact</h3><p>Contact sellers directly<br>through WhatsApp when listings are available.</p></div>
+</div>
+<div class="copyright">© 2026 BADU MALLA LK. All Rights Reserved.</div>
 </footer>
 
 <script>
 function searchProducts(){
-  const query=document.getElementById('searchInput').value.toLowerCase();
-  document.querySelectorAll('.product').forEach(product=>{
-    product.style.display=product.innerText.toLowerCase().includes(query)?'':'none';
-  });
-  document.getElementById('productHeading').innerText='Search Results';
+ const q=document.getElementById('searchInput').value.toLowerCase();
+ let count=0;
+ document.querySelectorAll('.product').forEach(p=>{
+  const match=p.dataset.name.toLowerCase().includes(q)||p.dataset.category.toLowerCase().includes(q);
+  p.style.display=match?'block':'none';
+  if(match)count++;
+ });
+ document.getElementById('productList').querySelector('.empty')?.remove();
+ if(!count)document.getElementById('productList').innerHTML='<div class="empty">No products found. Try another search.</div>';
 }
 function filterCategory(category){
-  document.querySelectorAll('.product').forEach(product=>{
-    product.style.display=product.dataset.category===category?'':'none';
-  });
-  document.getElementById('productHeading').innerText=category+' Products';
-  document.getElementById('products').scrollIntoView({behavior:'smooth'});
+ document.getElementById('searchInput').value='';
+ document.querySelectorAll('.product').forEach(p=>{
+  p.style.display=p.dataset.category===category?'block':'none';
+ });
+ document.getElementById('products').scrollIntoView({behavior:'smooth'});
 }
-function demoMessage(event){
-  event.preventDefault();
-  alert('This is a demo product. Seller contact will be connected later.');
+function showAll(){
+ document.getElementById('searchInput').value='';
+ document.querySelectorAll('.product').forEach(p=>p.style.display='block');
+ document.getElementById('productList').querySelector('.empty')?.remove();
 }
+function contactSeller(){
+ alert('Seller contact details will be available when real seller listings are added.');
+}
+document.getElementById('searchInput').addEventListener('keydown',e=>{
+ if(e.key==='Enter')searchProducts();
+});
 </script>
-
 </body>
 </html>
